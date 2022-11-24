@@ -131,9 +131,6 @@ vendor/lib/libmmcamera_chiron_imx386_semco.so
 vendor/lib/libmmcamera_chiron_ov5675_primax.so
 vendor/lib/libmmcamera_chiron_ov5675_qtech.so
 
-# Display calibration
-system/etc/qdcm_calib_data_jdi_fhd_video_dsi_panel.xml:vendor/etc/qdcm_calib_data_jdi_fhd_video_dsi_panel.xml
-
 # Fingerprint
 vendor/lib64/hw/fingerprint.fpc.so:vendor/lib64/hw/fingerprint.fpc.msm8998.so;FIX_SONAME
 vendor/lib64/hw/fingerprint.goodix.so:vendor/lib64/hw/fingerprint.goodix.msm8998.so;FIX_SONAME
